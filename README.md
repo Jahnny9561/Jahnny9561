@@ -26,6 +26,7 @@ Self-hosted on a 3-VM Proxmox setup - one running Ubuntu Server with PostgreSQL 
 | **Presenter CV** | Hands-free presentation control via hand signs - switch slides, move a pointer, all through a webcam | Python, Computer Vision |
 | **[Bankers Problem](https://github.com/Jahnny9561/BankersProblem)** | Interactive visualization of Dijkstra's Banker's Algorithm for deadlock avoidance | Rust, React (Tauri) |
 | **[wasd](https://github.com/Jahnny9561/wasd)** | Designed and implemented a custom programming language | C++ |
+| **[UDP File Sender](https://github.com/thr33bricks/UDP_file_sender)** | Built during Erasmus at CTU Prague - a file transfer tool using a custom protocol over UDP with CRC32 error detection and correction | C++, C |
 | **[LevToEuro Calculator](https://github.com/Jahnny9561/LevToEuro)** | Built for a real shop during Bulgaria's dual-currency transition period - converts between BGN and EUR and includes a dedicated change-giving tool for handling mixed-currency transactions at the till. | JavaScript |
 
 ---
